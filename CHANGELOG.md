@@ -8,7 +8,7 @@
 
 ### Fixed
 
-- Pin development, CI and production PostgreSQL to the reviewed 16.16 Alpine
+- Pin development, CI and production PostgreSQL to the security-patched 16.16 Alpine
   image digest, covering PostgreSQL 16.14 security issues including
   CVE-2026-16239, CVE-2026-14664 and CVE-2026-120154 without changing the database major version.
   Production activation requires a retained private backup, isolated restore,
